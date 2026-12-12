@@ -18,7 +18,7 @@ cmake --build --preset release
 
 build_dir="out/build/default"
 failed=0
-for test in utcommon utaos utsoa; do
+for test in utcommon utaos utsoa utpargrav; do
   echo "=== Running ${test} ==="
   if ! "${build_dir}/${test}/Release/${test}"; then
     failed=1

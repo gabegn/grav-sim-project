@@ -43,6 +43,8 @@ set(BUILD_GMOCK OFF CACHE BOOL "" FORCE)           # Disable Google Mock
 
 FetchContent_MakeAvailable(GSL googletest)
 
+find_package(TBB REQUIRED)
+
 if (ENABLE_CLANG_TIDY)
     find_program(CLANG_TIDY_EXE NAMES clang-tidy-22 clang-tidy)
     message(STATUS "Found clang-tidy: ${CLANG_TIDY_EXE}")
@@ -63,6 +65,8 @@ include(cmake/TestUtils.cmake)
 add_subdirectory(common)
 add_subdirectory(aos)
 add_subdirectory(soa)
+add_subdirectory(pargrav)
 add_subdirectory(utcommon)
 add_subdirectory(utaos)
 add_subdirectory(utsoa)
+add_subdirectory(utpargrav)
