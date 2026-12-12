@@ -1,6 +1,8 @@
 add_executable(pargrav)
 target_sources(pargrav PRIVATE
     src/main.cpp
+    include/parallel_config.hpp
+    src/parallel_config.cpp
     include/particle_system.hpp
     src/particle_system.cpp
 )

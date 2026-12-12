@@ -1,8 +1,10 @@
 set(COMMON_SRC_FILES
+  "${CMAKE_SOURCE_DIR}/pargrav/src/parallel_config.cpp"
   "${CMAKE_SOURCE_DIR}/pargrav/src/particle_system.cpp"
 )
 
 set(CURRENT_DIR_SRC_FILES
+  "${CMAKE_CURRENT_SOURCE_DIR}/test_parallel_config.cpp"
   "${CMAKE_CURRENT_SOURCE_DIR}/test_particle_system.cpp"
 )
 
