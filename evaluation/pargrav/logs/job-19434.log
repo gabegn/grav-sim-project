@@ -1,0 +1,2 @@
+Node stan: Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz, 112 logical CPUs
+perf events: duration_time,power/energy-pkg/,power/energy-ram/
