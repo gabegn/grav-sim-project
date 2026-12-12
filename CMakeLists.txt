@@ -51,7 +51,7 @@ if (ENABLE_CLANG_TIDY)
     if(CLANG_TIDY_EXE)
         set(CMAKE_CXX_CLANG_TIDY "${CLANG_TIDY_EXE};--header-filter=.*")
     else()
-        message(WARNING "clang-tidy not found")
+        message(STATUS "clang-tidy not found")
     endif()
 endif()
 

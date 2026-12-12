@@ -142,7 +142,7 @@ endif()\n"
   elseif(NOT COVERAGE_SUPPORTED)
     message(STATUS "Coverage targets for ${PARSED_ARGS_TARGET_NAME} are only available with GCC/Clang-compatible compilers.")
   else()
-    message(WARNING "gcovr not found. Coverage targets for ${PARSED_ARGS_TARGET_NAME} will not be available.")
+    message(STATUS "gcovr not found. Coverage targets for ${PARSED_ARGS_TARGET_NAME} will not be available.")
   endif()
 
 endfunction()
