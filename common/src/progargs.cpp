@@ -48,10 +48,7 @@ namespace common {
     if (args.size() != 5) {
       auto msg = std::format("{}: invoked with {} arguments", program_name_, args.size() - 1);
       msg += "\n\tExpected 4 arguments: <num_iterations> <width> <height> <time_step>";
-      msg += "\n\tReceived arguments:";
-      for (auto const & arg : args | std::views::drop(1)) {
-        msg += std::format(" {}", arg);
-      }
+      msg += std::format("\n\tReceived arguments: {}", args | std::views::drop(1));
       throw std::invalid_argument(msg);
     }
     num_iterations_ = parse_positive_int("num_iterations", args.at(1));
